@@ -15,8 +15,6 @@
 
 ### 💫 Executive Summary
 
-A driven **Senior Consultant & Software Engineer** with over 4+ years of hands-on expertise building enterprise-grade backend systems, resilient microservices architectures, and high-performance cloud platforms. Passionate about solving complex system design challenges, optimizing SQL performance, and bridging backend scalability with intuitive UI/UX frontend experiences.
-
 - 🔭 **Currently Working On:** High-throughput backend systems, distributed event streams, and AI-powered interface prototypes.
 - 🎯 **Core Expertise:** Java 8/11/17, Spring Boot ecosystem, AWS Cloud Services, Event-Driven Architectures (Kafka), and Relational Data Modeling.
 - 🎨 **UX/UI & Frontend:** Creating clean single-page applications and responsive analytics dashboards using ReactJS and Figma.
